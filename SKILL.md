@@ -6,7 +6,7 @@ description: Use when reporting, interpreting, or designing a score for an agent
 # Auditing evals for hollowness
 
 A hollow test passes whether or not the code works (Thasnim's six hollow shapes,
-summarized in `/workspace/tdd-with-ai-agents/index.md:392`). A hollow eval
+summarized in `tdd-with-ai-agents` §5). A hollow eval
 does the same thing for a score: the number comes out good whether or not the
 model has the capability. The fix is the same as for tests: break something on
 purpose, predict what should happen to the number, and check that it moves.
