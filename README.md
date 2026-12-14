@@ -29,3 +29,5 @@ Open [SKILL.md](SKILL.md) to read the instructions. To install it in a project t
 mkdir -p .agents/skills
 git clone https://github.com/jeremysball/auditing-evals-for-hollowness.git .agents/skills/auditing-evals-for-hollowness
 ```
+
+[MIT license](LICENSE.md)
